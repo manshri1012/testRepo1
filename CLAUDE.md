@@ -9,6 +9,8 @@
 - Use plan mode for verification steps, not just building.
 - Write detailed specs upfront to reduce ambiguity.
 
+
+
 ### 2. Subagent Strategy
 
 - Use subagents liberally to keep the main context window clean.
